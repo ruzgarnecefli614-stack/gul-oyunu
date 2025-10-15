@@ -1,0 +1,74 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+
+
+<style>
+body{
+    transition: all 1s;
+}
+
+.Dark{
+    background-color: black;
+color: white;
+}
+
+h1,p{
+    text-align: center;
+}
+.buttnos{
+display: flex;
+justify-content: center;
+gap: 10px;
+}
+.buttnos button{
+    padding: 10px;
+}
+.area{
+    width: 100%;
+    min-height: 200px;
+    background-color: lightgreen;
+    margin-top: 10px;
+
+    border: 3px dashed green;
+}
+
+.area{
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+gap: 10px;
+}
+
+.circle{
+width: 60px;
+height: 60px;
+background-color: red;
+border-radius: 50%;
+display: flex;
+justify-content: center;
+align-items: center;
+font-size: 20px;
+color: white;
+}
+
+</style>
+</head>
+<body class="Dark">
+    
+<h1>bag oyunu </h1>
+<p>elinle gul ek </p>
+<div class="buttnos">
+<button class="gulEk">gul ek </button>
+<button class="GulQopar">gulu qopar </button>
+<button class="toogle">bagi isiqlandir/sondur </button>
+</div>
+<div class="area">
+    <p class="circle"></p>
+</div>
+    <script src="script.js"></script>
+</body>
+</html>
